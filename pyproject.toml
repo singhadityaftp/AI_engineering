@@ -1,0 +1,33 @@
+[project]
+name = "ai-engineering"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aditya Singh", email = "aditya.singh@mercedes-benz.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "groq>=1.7.0",
+]
+
+[project.scripts]
+ai-engineering = "ai_engineering:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = [
+    "week2/promptChaining",
+    "week2/Protfolio",
+    "week2/protfolio",
+    "week2/portfolio",
+    "week2/basicRag",
+    "week2/embeddings",
+    "week2/fullRag",
+    "week2/quadarantDB",
+    "week2/qdrantFilter",
+]

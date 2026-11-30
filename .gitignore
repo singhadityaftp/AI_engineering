@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+Profile/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+.env*
+!.env.example
+
+# Windows reserved-name artifacts
+nul

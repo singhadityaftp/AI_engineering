@@ -1,0 +1,22 @@
+[project]
+name = "qdrantfilter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aditya Singh", email = "aditya.singh@mercedes-benz.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "groq>=1.7.0",
+    "qdrant-client>=1.20.0",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.scripts]
+qdrantfilter = "qdrantfilter:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"

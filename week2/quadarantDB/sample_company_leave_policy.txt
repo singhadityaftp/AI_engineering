@@ -1,0 +1,183 @@
+NORTHSTAR DEMO LABS - EMPLOYEE LEAVE POLICY
+Document ID: DEMO-HR-LEAVE-001
+Version: 1.0
+Effective date: January 1, 2026
+Policy owner: Demo Human Resources
+
+IMPORTANT: This is a fictional policy created for Qdrant and RAG practice.
+It is not an actual employer policy, legal advice, or a statement of statutory
+entitlements. All names, rules, and examples in this document are synthetic.
+
+SECTION 1: SCOPE AND LEAVE YEAR
+This policy applies to full-time employees of Northstar Demo Labs in its
+fictional Bengaluru and Mumbai offices. Contractors and interns are not covered;
+their time-off terms are defined in their individual agreements.
+The leave year runs from January 1 through December 31.
+One working day equals eight scheduled working hours. Weekends and office
+holidays are excluded from leave deductions for employees on a Monday-Friday
+schedule. All day counts below refer to working days unless stated otherwise.
+
+SECTION 2: ANNUAL LEAVE
+Full-time employees receive 18 days of annual leave per complete leave year.
+Annual leave accrues at 1.5 days per completed month of employment, including
+months completed during probation. Accrual is credited at month-end.
+Employees may use only their available balance; borrowing future annual leave
+is not permitted.
+Annual leave of one or two consecutive days requires three working days'
+advance notice. Annual leave of three or more consecutive days requires
+10 working days' advance notice.
+The reporting manager approves annual leave based on staffing and handover.
+The normal maximum is 10 consecutive annual-leave days per request.
+A longer request needs approval from both the department head and HR.
+
+SECTION 3: ANNUAL LEAVE CARRY-FORWARD AND EXPIRY
+Employees may carry forward up to five unused annual-leave days into the next
+leave year. Any unused annual leave above five days expires on December 31.
+Carried-forward days must be used by March 31 of the next leave year.
+Unused carried-forward days expire after March 31.
+The HR portal deducts carried-forward annual leave before current-year leave.
+Annual leave cannot be exchanged for cash during employment.
+Example: An employee with eight unused days on December 31 carries forward
+five days; the other three expire. If two carried-forward days remain after
+March 31, those two also expire.
+
+SECTION 4: SICK LEAVE
+Full-time employees receive 10 days of sick leave on January 1, or on their
+joining date if they join during the year. This allowance is not prorated.
+Sick leave is available during probation.
+Employees should notify their reporting manager before their scheduled start
+time on the first sick day. If a medical emergency prevents this, notification
+must be made as soon as reasonably possible.
+A medical certificate is required for three or more consecutive sick-leave
+days. One or two consecutive sick-leave days do not require a certificate.
+Medical certificates must be uploaded to the restricted HR portal, not to a
+team chat. Sick leave does not carry forward and is not paid out.
+After sick leave is exhausted, an employee may request available annual leave
+or unpaid leave. Neither conversion happens automatically.
+
+SECTION 5: CASUAL LEAVE
+Full-time employees receive six casual-leave days on January 1, or on their
+joining date if they join during the year. This allowance is not prorated.
+Casual leave covers short personal commitments such as household appointments.
+No more than two consecutive casual-leave days may be taken per request.
+Planned casual leave requires one working day's notice and manager approval.
+For an unexpected personal emergency, notify the manager as soon as possible
+and submit the request within two working days after returning.
+Casual leave expires on December 31, cannot carry forward, and is not paid out.
+
+SECTION 6: OFFICE HOLIDAYS AND OPTIONAL HOLIDAYS
+Each office observes 10 fixed paid holidays listed in its own annual calendar.
+The Bengaluru and Mumbai calendars may contain different holiday dates.
+Employees also receive two optional-holiday days per leave year.
+An optional holiday must be selected from the employee's office calendar and
+requested at least five working days in advance.
+Optional holidays require manager approval, do not carry forward, and cannot
+be converted into annual leave or cash.
+This document does not list holiday dates; consult the applicable office
+calendar rather than assuming that a particular date is a holiday.
+
+SECTION 7: PARENTAL LEAVE
+Under this fictional policy, an eligible primary caregiver receives
+60 paid working days of parental leave following a birth or adoption.
+An eligible secondary caregiver receives 15 paid working days.
+Eligibility requires six completed months of employment before leave begins.
+Caregiver designation is based on the employee's caregiving role, not gender.
+Two employees at Northstar Demo Labs supporting the same child cannot both
+claim primary-caregiver leave for the same event.
+Primary-caregiver leave must be taken as one continuous block starting within
+90 calendar days of the birth or placement.
+Secondary-caregiver leave may be split into up to three blocks and must be
+completed within 180 calendar days of the birth or placement.
+Employees should provide 30 calendar days' notice when the event is foreseeable.
+HR and the reporting manager approve parental leave.
+Unused parental leave is not carried forward or paid out.
+
+SECTION 8: BEREAVEMENT LEAVE
+Employees receive up to five paid bereavement-leave days per event following
+the death of a spouse, domestic partner, child, parent, sibling, or grandparent.
+There is no minimum service requirement, and probationary employees are eligible.
+Notify the manager as soon as possible. Advance notice is not required.
+Bereavement leave must be used within 30 calendar days of the event.
+HR may approve additional unpaid leave when needed.
+Bereavement leave is separate from annual, casual, and sick leave.
+
+SECTION 9: COMPENSATORY TIME OFF
+Compensatory time off is available only for work on a scheduled weekly rest day
+or a fixed office holiday that was approved in advance by the department head.
+At least four but fewer than eight approved hours earns a half-day credit.
+Eight approved hours earns one full-day credit. A maximum of one day can be
+earned for any single rest day or holiday worked.
+Ordinary extra hours on a normal working day do not earn compensatory leave.
+The employee must submit the work record within seven calendar days.
+Approved credits must be used within 60 calendar days of the date worked.
+Requests to use credits need two working days' notice and manager approval.
+Unused credits expire and cannot be exchanged for cash.
+
+SECTION 10: UNPAID LEAVE
+Employees with insufficient paid leave may request unpaid leave.
+Unpaid leave is not an automatic entitlement under this fictional policy.
+Requests of up to five consecutive working days require manager and HR approval.
+Requests exceeding five consecutive working days also require department-head
+approval. The normal maximum is 20 unpaid-leave days per leave year.
+Exceptions beyond 20 days require written approval from the HR director.
+Unpaid leave requires five working days' notice unless there is an emergency.
+Annual leave does not accrue in a calendar month spent entirely on unpaid leave.
+Payroll determines salary deductions using the employee's scheduled working
+days for the relevant month; this document does not specify a fixed cash amount.
+
+SECTION 11: PROBATION AND NEW JOINERS
+The standard probation period is three calendar months.
+Annual leave accrues during probation but cannot normally be used until
+probation is completed. HR may approve an emergency exception.
+Sick, casual, bereavement, and optional-holiday leave can be used during
+probation under their respective rules.
+Parental leave requires six completed months of service regardless of
+probation status.
+Annual leave for new joiners follows completed-month accrual rather than a
+full 18-day allocation on the joining date.
+Example: An employee joining on July 1 and completing July through December
+earns nine annual-leave days by December 31, assuming no fully unpaid month.
+
+SECTION 12: REQUESTS, APPROVALS, AND CANCELLATIONS
+Submit leave requests in the HR portal with the leave type, dates, and a brief
+handover note. Avoid including medical diagnoses in general leave descriptions.
+A request is pending until all required approvers approve it.
+Submitting a request or receiving no response does not mean approval.
+Employees may cancel a pending request in the portal.
+Cancelling approved leave before it starts requires manager confirmation.
+Any unused days are restored only after the cancellation is recorded.
+For an early return, notify the manager and HR so unused days can be restored.
+For an extension, submit a new request; approval of the original dates does
+not automatically approve additional days.
+
+SECTION 13: HALF-DAYS AND LEAVE COMBINATIONS
+Annual, sick, casual, and compensatory leave may be taken in half-day units.
+An optional holiday must be taken as a full day.
+Annual and casual leave cannot be combined into one continuous absence.
+Sick leave may immediately precede or follow annual leave when the illness is
+genuine; medical-certificate rules still apply.
+Weekends and fixed office holidays between approved leave dates are not
+deducted from the leave balance for Monday-Friday employees.
+Example: Annual leave on Friday and the following Monday deducts two days,
+provided neither date is an office holiday.
+
+SECTION 14: LEAVING THE COMPANY
+At separation, unused accrued annual leave from the current leave year is
+eligible for payout, up to a maximum of 18 days.
+Carried-forward annual leave is not eligible for separation payout.
+Sick, casual, optional-holiday, parental, bereavement, and compensatory leave
+are not paid out at separation.
+Leave during a notice period requires manager and HR approval.
+An existing leave balance does not automatically shorten the notice period.
+The payout rate is determined by payroll and is not specified in this document.
+
+SECTION 15: POLICY QUESTIONS AND UNSUPPORTED INFORMATION
+For balance discrepancies, raise an HR portal ticket within 30 calendar days
+of noticing the discrepancy. HR aims to respond within three working days.
+For exceptions, obtain written approval from the authority named in the
+relevant section before relying on the exception.
+This document does not define business-travel allowances, insurance benefits,
+remote-work eligibility, salary bands, or rules for contractors and interns.
+If an answer is not present here, it should be reported as not specified.
+This version takes effect on January 1, 2026. No earlier policy version is
+included in this practice document.
